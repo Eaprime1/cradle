@@ -1,6 +1,18 @@
+> Stage: seed · Gateway: closed · Consent: required
+
 # The Cradle Through the Cradles
 
 A Serious Play scenario for one to three players, about 20 minutes. Bring a sheet of paper and an optional one-second metronome. You play the people who make, use, and inherit a Cradle. The Cradle itself is the concept traveling through the game.
+
+## Refuse, leave, pause, return
+
+Every participant and every person represented in the scene can refuse an offer or leave the Cradle. An explicit yes opens the agreed passage. Consent can be withdrawn at any later beat. Silence leaves the offer pending.
+
+A player may pause or end participation immediately, without giving a reason or waiting for the keeper, witness, or group. Stop the clock when this happens. A character may retrieve their belongings and agreed share and leave. Resolve remaining shared obligations with the people who continue; those obligations do not hold the departing person at the gate. Record a pause only if the player wants it recorded.
+
+Re-entry begins with a fresh offer and an explicit yes. The keeper and witness support this process. Neither role grants permission to refuse or leave.
+
+Read the [consent framework](../ethics/consent-framework.md) and use the [journey sheet](journey-sheet.md) to carry state between eras.
 
 ## Zero point
 
@@ -22,7 +34,7 @@ For two players, take the roles of keeper and traveler. For three, add a witness
 
 ## One hertz
 
-Run four beats in each era. Use a metronome for the beats or count manually. Pause between beats for discussion, then resume on a fresh beat.
+Run four beats in each era. A beat is one opportunity for each rule to act. When using a one-hertz metronome, one tick advances one prepared beat. Pause the clock for observation, decisions, consent, and writing; resume when everyone continuing is ready. Manual beats work the same way.
 
 1. **Observe.** Say what changed in the scene and who is affected.
 2. **Offer.** The affected person can accept or refuse. If they refuse, leave them free to go with what they brought. Record any situation where that freedom is obstructed as strain.
@@ -31,7 +43,7 @@ Run four beats in each era. Use a metronome for the beats or count manually. Pau
 
 If a keeper attempts an action that would force passage, withhold a person’s own share to compel agreement, or obstruct their departure, stop the action and record strain. People can keep discussing the dispute or leave the scene. There is no timer for consent.
 
-To germinate a rule, use an era’s named action below. To replace or retire a rule, write its former wording, final effect, and reason for ending. Any person still relying on it needs an agreed path forward. Preserve the entry when the rule leaves play.
+To germinate a rule, use an era’s named action below. To replace or retire a rule, write its former wording, final effect, and reason for ending. For a shared rule, agree on how continuing participants will handle its remaining obligations. An individual's departure takes effect immediately. Preserve the entry when the rule leaves play.
 
 ## Four eras
 
