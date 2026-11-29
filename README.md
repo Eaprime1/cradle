@@ -32,3 +32,7 @@ primordium → **cradle** → prime
 
 Passage through a cradle is consented passage. Entry without the possibility
 of refusal is not passage — it is adulteration. See [ethics/](ethics/).
+
+## Serious Play
+
+Play [The Cradle Through the Cradles](serious-play/cradle-through-the-cradles.md), a journey from a rock shelter to a city and the retirement of its rules. Use the [journey sheet](serious-play/journey-sheet.md) to track seeds, consent, inheritance, and departure. Participants can refuse, pause, or leave at any beat.
